@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Rozhkovan.Calculatorbib.Test/Rozhkovan.Calculatorbib.Test.csproj" />
+  <Project Path="Rozhkovan.Calculatorbib/Rozhkovan.Calculatorbib.csproj" />
+  <Project Path="Rozhkovan_WPF/Rozhkovan_WPF.csproj" />
+</Solution>
